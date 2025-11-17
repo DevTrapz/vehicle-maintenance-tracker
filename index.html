@@ -3,9 +3,60 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vehicle Maintenance Tracker</title>
+    <title>Vehicle Maintenance Tracker - Download</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
   </head>
-  <body>
-    <a href="./app-debug.apk"></a>
+  <body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+    <div
+      class="bg-white shadow-xl rounded-2xl max-w-lg w-full p-8 md:p-12 text-center"
+    >
+      <h1 class="text-3xl font-bold text-gray-900 mb-3">
+        Vehicle Maintenance Tracker
+      </h1>
+
+      <p class="text-base text-gray-600 mb-8">
+        WGU D424 Software Engineering Capstone Project
+      </p>
+
+      <p class="text-lg text-gray-700 mb-10">
+        This application helps you track and manage your vehicle's service
+        history. Log maintenance activities, view costs, and set reminders for
+        future service.
+      </p>
+
+      <a
+        href="./VehicleMaintenanceTracker.apk"
+        download="VehicleMaintenanceTracker.apk"
+        class="w-full inline-flex items-center justify-center px-8 py-4 bg-blue-600 text-white text-lg font-semibold rounded-xl shadow-lg hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 transition duration-300 ease-in-out"
+      >
+        <svg
+          class="w-6 h-6 mr-3"
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="2"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"
+          />
+        </svg>
+
+        Download Android APK
+      </a>
+
+      <p class="text-sm text-gray-500 mt-8">
+        <strong>Note:</strong> After downloading, you may need to enable
+        "Install from unknown sources" in your Android device's settings to
+        install the application.
+      </p>
+    </div>
   </body>
 </html>
